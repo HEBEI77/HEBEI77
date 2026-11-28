@@ -22,7 +22,6 @@ These days I just do whatever. Sometimes kernels, sometimes AI stuff, sometimes 
 ## Contact
 
 - Discord: HEBEI77
-- Email: yoman121271@gmail.com
 
 ## When I'm not coding
 
