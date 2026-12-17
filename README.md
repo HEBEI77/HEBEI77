@@ -1,28 +1,9 @@
-<div align="center">
-
 # hey, I'm HEBEI77
 
-I build things that probably shouldn't work, then make them work anyway.
+I write Minecraft server plugins in Java. If you'd like to hire me to build a Paper plugin or fix one that broke after an update, message me on Discord: `HEBEI77`.
 
-</div>
+## Things I've worked on
 
-## About
-
-Self-taught. I spend too much time making stuff that is either useful or completely pointless. Usually both.
-
-These days I just do whatever. Sometimes kernels, sometimes AI stuff, sometimes Minecraft mods.
-
-## What I mess with
-
-- Python for bots and quick scripts
-- Java for Fabric mods and Bukkit plugins
-- C for small tools and kernel builds
-- Rust when I want the compiler to yell at me
-
-## Contact
-
-- Discord: HEBEI77
-
-## When I'm not coding
-
-Gaming, breaking things to see how they work, sleeping when I feel like it.
+- [SequenceGuard](https://github.com/HEBEI77/SequenceGuard) is a Paper plugin I wrote to make loot and enchanting rolls harder for players to predict, even if they know the world seed.
+- I [fixed a scoreboard bug in PacketEvents](https://github.com/retrooper/packetevents/pull/1650). Minecraft 1.7.10 clients were getting two fields that didn't exist until 1.8, so they couldn't read the packet.
+- In [MobileGlues](https://github.com/MobileGL-Dev/MobileGlues/pull/60), I stopped the renderer from clearing part of a buffer it was about to overwrite. I benchmarked the change on the Snapdragon 665 phone I play on.
